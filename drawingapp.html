@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Drawing App</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="drawingapp.css" />
+</head>
+<body>
+
+  <div id="paintArea">
+    <canvas id="canvas"></canvas>
+  </div>
+
+  <div class="options glass">
+    <div class="tools" id="tools-section">
+      
+      <div class="tools-top">
+        <!-- Pen Size -->
+        <div class="tools-wrapper">
+          <h5><span id="tool-type">Pen</span> Size:</h5>
+          <input type="range" id="pen-slider" value="4" />
+        </div>
+
+        <!-- Pen Color Center -->
+        <div class="tools-wrapper">
+          <h5>Pen Color:</h5>
+          <input type="color" id="color-input" />
+        </div>
+
+        <!-- Background Color Right -->
+        <div class="tools-wrapper">
+          <h5>Background Color:</h5>
+          <input type="color" id="color-background" />
+        </div>
+      </div>
+
+      <div class="button-group">
+        <button id="button-clear">Clear</button>
+        <button id="button-pen">Pen</button>
+        <button id="button-erase">Erase</button>
+        <button id="button-save">Save</button>
+        <button id="button-undo">Undo</button>
+        <button id="button-redo">Redo</button>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="drawingapp.js"></script>
+</body>
+</html>
+
+
